@@ -13,7 +13,6 @@ I'm a strategy and operations analyst who works in code. I use Python, SQL and o
 - 🧑‍🏫 **UT Arlington:** teaching assistant for Operations Research and Systems Engineering. Taught and ran lab sessions for 140 students.
 
 ## 🛠️ Tools
-## 🛠️ Tools
 
 | Area | Tools |
 |---|---|
