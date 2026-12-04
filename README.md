@@ -1,18 +1,24 @@
 # Hi, I'm Dev Kandala 👋
 
+
 I'm a strategy and operations analyst who works in code. I use Python, SQL and operations research to turn messy business data into forecasts, dashboards and decisions.
+
 
 - 🎯 **Now:** looking for strategy & operations, program management and business operations roles
 - 📍 **Based in:** Dallas, TX, and open to relocating anywhere in the US
 - 🎓 **Education:** M.Sc. Industrial Engineering & Management, University of Texas at Arlington (2026, distinction)
 
+
 ## 💼 What I've worked on
+
 
 - 📊 **Accenture:** built patient-based forecasts, KPI dashboards and launch scorecards for a $120M+ oncology portfolio. Automated reporting with Excel VBA and a Python analytics platform, and supported its migration to a web platform. Promoted within three years.
 - ⚡ **EDPR North America (renewable energy):** PMO intern supporting monthly CapEx budgeting and forecasting, project schedules and asset allocation, with direct exposure to the CEO's office.
 - 🧑‍🏫 **UT Arlington:** teaching assistant for Operations Research and Systems Engineering. Taught and ran lab sessions for 140 students.
 
+
 ## 🛠️ Tools
+
 
 | Area | Tools |
 |---|---|
@@ -21,12 +27,24 @@ I'm a strategy and operations analyst who works in code. I use Python, SQL and o
 | **Reporting & BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black) ![Excel / VBA](https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=flat-square&logoColor=white) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logoColor=white) |
 
+
 ## 🚀 Projects
+
 
 | Project | Headline finding | Links |
 |---|---|---|
 | **Retail demand forecasting & inventory planning** | Better forecasts could cut inventory by **~19%** at the same fill rate, by fixing an 11% under-forecast of the holiday ramp. 200 products, Python, LightGBM, inventory simulation. | [Repo](https://github.com/devk-stack/retail-demand-forecasting) · [Live dashboard](https://retail-demand-forecasting-x8vcy875ekpzzkqop9mptp.streamlit.app) |
+| **AI-assisted cancer-screening triage** | A cost-based alert threshold catches **211 of 212** cancers with 50 false alarms (AUC 0.995). Python, scikit-learn, SQL. | [Repo](https://github.com/Devk-stack/AI-cancer-screening-triage) |
+| **Patient survival analysis** | Median survival is **428 days** for fully active patients vs **201** for limited ones; each step down in function raises risk ~1.7x. Kaplan-Meier, Cox model. | [Repo](https://github.com/Devk-stack/Patient-survival) |
+| **Diabetes risk tiers** | Contacting the top **30%** by risk reaches **59%** of cases. Risk model, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/Diabetes-risk-tiers) |
+| **AI use-case prioritization (illustrative)** | Top five of 12 use cases carry about **$60M** of expected 3-year net value for $11.8M of build cost. 10,000-scenario Monte Carlo. | [Repo](https://github.com/Devk-stack/AI-use-case-prioritization) |
+| **PMO portfolio health (simulated data)** | **52 of 200** projects are red; forecast overrun is **$64.4M** (5.8% of budget). Earned-value metrics, early-warning model. | [Repo](https://github.com/Devk-stack/PMO-portfolio-health) |
+| **Clinical-trial operations (simulated data)** | Enrollment is **191 patients behind** plan at month 14; the best recovery scenario still slips about a month. Simulation, SQL. | [Repo](https://github.com/Devk-stack/Clinical-trial-operations) |
+| **Automated monthly executive reporting** | One command builds a board deck, Excel workbook and summary for any month. Python, python-pptx. | [Repo](https://github.com/Devk-stack/Automated-monthly-reporting) |
+
 
 ## 📫 Contact
 
+
 [![Email](https://img.shields.io/badge/Email-devnathkandala10%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devnathkandala10@gmail.com)
+
