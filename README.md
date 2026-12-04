@@ -23,7 +23,9 @@ I'm a strategy and operations analyst who works in code. I use Python, SQL and o
 
 ## 🚀 Projects
 
-Analytics and operations projects are in my pinned repositories below.
+| Project | Headline finding | Links |
+|---|---|---|
+| **Retail demand forecasting & inventory planning** | Better forecasts could cut inventory by **~19%** at the same fill rate, by fixing an 11% under-forecast of the holiday ramp. 200 products, Python, LightGBM, inventory simulation. | [Repo](https://github.com/devk-stack/retail-demand-forecasting) · [Live dashboard](https://retail-demand-forecasting-x8vcy875ekpzzkqop9mptp.streamlit.app) |
 
 ## 📫 Contact
 
