@@ -46,6 +46,9 @@ My earlier GitHub account was deleted and I started this one in December 2026. T
 | **COVID hospital strain** | Hospital admissions followed case counts by about **9 days**; vaccination cut hospital burden per case by **half**. Python, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/COVID-hospital-strain) |
 | **COVID vaccine rollout & supplier mix** | Two mRNA makers supplied **87%** of **3.5B** doses; national income set the pace of rollout. Python, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/COVID-vaccine-rollout) |
 | **US health spending vs outcomes** | The US spent **2.1x** the peer average per person and had **3.6 fewer years** of life expectancy (2019). Regression, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/Health-spending-vs-outcomes) |
+| **Large-scale sales data automation (simulated data)** | 3M order lines cleaned and analysed in SQL in ~22 s; gross margin fell **1.0 pt** (~$4.4M a year), almost all in one channel. SQL, Python, Excel, Tableau-ready. | [Repo](https://github.com/Devk-stack/Sales-data-automation-pipeline) |
+| **Solar portfolio DCF (simulated data)** | With a $1.6B budget, fund **7 of 12** projects: **$185M** NPV at a 9.2% IRR vs a 7.5% hurdle. 1M hourly generation rows, DCF, Monte Carlo. | [Repo](https://github.com/Devk-stack/Solar-portfolio-DCF) |
+| **Competitive analysis (simulated data)** | A low-price entrant took **67%** of share gained in two years; **54%** of the incumbent's loss sits in 4 of 18 cells. 1.3M deals, SQL, Python. | [Repo](https://github.com/Devk-stack/Competitive-analysis-share-shift) |
 
 ## 📫 Contact
 
