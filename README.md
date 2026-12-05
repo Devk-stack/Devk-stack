@@ -1,6 +1,6 @@
 # Dev Kandala
 
-**Strategy and operations professional. I turn large, messy business datasets into forecasts, financial models and decisions that leadership can act on.**
+**Strategy and operations professional and self-taught coder. I turn large, messy business datasets into forecasts, financial models and decisions that leadership can act on.**
 
 Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](mailto:devnathkandala10@gmail.com)
 
