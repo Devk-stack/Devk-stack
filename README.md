@@ -30,6 +30,8 @@ I'm a strategy and operations analyst who works in code. I use Python, SQL and o
 
 ## 🚀 Projects
 
+My earlier GitHub account was deleted and I started this one in December 2026. The projects below are the work I've published since.
+
 
 | Project | Headline finding | Links |
 |---|---|---|
