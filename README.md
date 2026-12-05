@@ -43,7 +43,9 @@ My earlier GitHub account was deleted and I started this one in December 2026. T
 | **PMO portfolio health (simulated data)** | **52 of 200** projects are red; forecast overrun is **$64.4M** (5.8% of budget). Earned-value metrics, early-warning model. | [Repo](https://github.com/Devk-stack/PMO-portfolio-health) |
 | **Clinical-trial operations (simulated data)** | Enrollment is **191 patients behind** plan at month 14; the best recovery scenario still slips about a month. Simulation, SQL. | [Repo](https://github.com/Devk-stack/Clinical-trial-operations) |
 | **Automated monthly executive reporting** | One command builds a board deck, Excel workbook and summary for any month. Python, python-pptx. | [Repo](https://github.com/Devk-stack/Automated-monthly-reporting) |
-
+| **COVID hospital strain** | Hospital admissions followed case counts by about **9 days**; vaccination cut hospital burden per case by **half**. Python, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/COVID-hospital-strain) |
+| **COVID vaccine rollout & supplier mix** | Two mRNA makers supplied **87%** of **3.5B** doses; national income set the pace of rollout. Python, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/COVID-vaccine-rollout) |
+| **US health spending vs outcomes** | The US spent **2.1x** the peer average per person and had **3.6 fewer years** of life expectancy (2019). Regression, SQL, Excel pivots. | [Repo](https://github.com/Devk-stack/Health-spending-vs-outcomes) |
 
 ## 📫 Contact
 
