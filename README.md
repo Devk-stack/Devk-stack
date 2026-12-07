@@ -4,6 +4,13 @@
 
 Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](mailto:devnathkandala10@gmail.com)
 
+## Renewable energy
+
+- **[Fleet-generation-analytics](https://github.com/Devk-stack/Fleet-generation-analytics):** where a 50-plant solar and wind fleet loses energy and revenue; 5.1M rows of SCADA data (simulated data).
+- **[solar-om-triage-agent](https://github.com/Devk-stack/solar-om-triage-agent):** an LLM agent that triages solar underperformance, quantifies revenue at risk and drafts work orders (synthetic data).
+- **[Solar-portfolio-DCF](https://github.com/Devk-stack/Solar-portfolio-DCF):** with a $1.6B budget, funds 7 of 12 solar projects for $185M NPV at a 9.2% IRR vs a 7.5% hurdle (simulated data).
+- **[Solar-OM-analytics](https://github.com/Devk-stack/Solar-OM-analytics):** where a 12-site solar fleet's maintenance budget goes; 500k work orders (simulated data).
+
 ## Profile
 
 - **Focus:** Project management and consulting, PMO, commercial and data analytics
