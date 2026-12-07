@@ -1,13 +1,13 @@
 # Dev Kandala
 
-**Strategy and operations professional and self-taught coder. I turn large, messy business datasets into forecasts, financial models and decisions that leadership can act on.**
+**Project management consultant. I turn large, messy business datasets into forecasts, financial models and decisions that leadership can act on.**
 
 Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](mailto:devnathkandala10@gmail.com)
 
 ## Profile
 
-- **Focus:** Strategy and business operations, program management, commercial and data analytics
-- **Education:** M.Sc. Industrial Engineering and Management, University of Texas at Arlington (2026, with distinction)
+- **Focus:** Project management and consulting, PMO, commercial and data analytics
+- **Education:** M.Sc. Engineering/Industrial Management, University of Texas at Arlington (2026, with distinction)
 - **Core skills:** Python, SQL, forecasting, optimization and operations research, financial modeling (DCF, Monte Carlo), Excel and VBA, Power BI, Tableau-ready data
 
 ## Experience
