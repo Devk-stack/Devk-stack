@@ -13,9 +13,9 @@ Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](m
 
 ## Profile
 
-- **Focus:** Project management and consulting, PMO, commercial and data analytics
+- **Focus:** Project management and consulting, PMO, commercial and data analytics (first); product design and UX research (second): [design portfolio](https://devk-stack.github.io/uiux-portfolio/) with 5 case studies
 - **Education:** M.Sc. Engineering/Industrial Management, University of Texas at Arlington (2026, with distinction)
-- **Core skills:** Python, SQL, forecasting, optimization and operations research, financial modeling (DCF, Monte Carlo), Excel and VBA, Power BI, Tableau-ready data
+- **Core skills:** CAPM; schedules, earned value and budget-vs-plan; Python, SQL, forecasting, optimization and operations research, financial modeling (DCF, Monte Carlo), Excel and VBA, Power BI, Tableau-ready data
 
 ## Experience
 
