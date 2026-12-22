@@ -19,7 +19,8 @@ Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](m
 
 ## Experience
 
-- **Accenture, Associate (2020 to 2022).** Built patient-based forecasts, KPI dashboards and launch scorecards for a $120M+ oncology portfolio; automated reporting with Excel VBA and a Python analytics platform and supported its migration to a web platform. Promoted within three years.
+- **Accenture, Associate (2020 to 2022).** Built patient-based forecasts, KPI dashboards and launch scorecards for a $120M+ oncology portfolio; automated reporting with Excel VBA and a Python analytics platform, and led UAT for migrating forecasting to a web platform. Promoted within three years.
+- **BRDG Group, Associate, Valuation & Due Diligence (2023).** Built a 5-year DCF for a ~$800M Swedish manufacturer, cross-checked against six listed peers, and supported due diligence on European deals.
 - **EDPR North America, PMO Intern (2024).** Supported monthly CapEx budgeting and forecasting, project schedules and asset allocation, with direct exposure to the CEO's office.
 - **University of Texas at Arlington, Teaching Assistant (2026).** Operations Research and Systems Engineering; taught and ran lab sessions for 140 students.
 
