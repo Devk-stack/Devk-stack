@@ -1,6 +1,6 @@
 # Dev Kandala
 
-**Project management consultant. I turn large, messy business datasets into forecasts, financial models and decisions that leadership can act on.**
+**Consultant and project manager. I find what is slowing a business, run the fix, and prove it with data. Self-taught UX/UI designer, so I can design the tools too.**
 
 Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](mailto:devnathkandala10@gmail.com)
 
@@ -13,7 +13,7 @@ Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](m
 
 ## Profile
 
-- **Focus:** Project management and consulting, PMO, commercial and data analytics (first); product design and UX research (second): [design portfolio](https://devk-stack.github.io/uiux-portfolio/) with 5 case studies
+- **Focus:** Consulting and project management, PMO, commercial and data analytics (first); self-taught UX/UI design (second): [design portfolio](https://devk-stack.github.io/uiux-portfolio/) with 5 case studies
 - **Education:** M.Sc. Engineering/Industrial Management, University of Texas at Arlington (2026, with distinction)
 - **Core skills:** schedules, earned value and budget-vs-plan; Python, SQL, forecasting, optimization and operations research, financial modeling (DCF, Monte Carlo), Excel and VBA, Power BI, Tableau-ready data
 
