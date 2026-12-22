@@ -1,6 +1,6 @@
 # Dev Kandala
 
-**Consultant and project manager. I find what is slowing a business, run the fix, and prove it with data. Self-taught UX/UI designer, so I can design the tools too.**
+**Dev is a consultant and project manager. He finds what is slowing a business, runs the fix, and proves it with data. As a self-taught UX/UI designer, he designs the tools too.**
 
 Dallas, TX · Open to relocation within the US · [devnathkandala10@gmail.com](mailto:devnathkandala10@gmail.com)
 
